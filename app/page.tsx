@@ -187,7 +187,7 @@ export default function Home() {
             </p>
           </div>
           <p className="text-[10px] tracking-[0.1em] text-white/40">
-            © {new Date().getFullYear()} ADENSÉ. All rights reserved.
+            © 2026 ADENSÉ. All rights reserved.
           </p>
         </div>
       </footer>
